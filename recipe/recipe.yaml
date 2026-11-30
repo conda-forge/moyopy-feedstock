@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.22.2"
+  version: "0.22.3"
 
 package:
   name: moyopy
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/moyopy/moyopy-${{ version }}.tar.gz
-  sha256: 04802ecbb34270572332d1fd0957cd88cb24f08c62f050ae548feccbd80f3da2
+  sha256: 3c55d3b99da9a653a3f92f2b2a30ae5ed9d9d56e843f59053e9d1ac37483cf7b
 
 build:
   number: 0
